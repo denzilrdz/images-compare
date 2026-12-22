@@ -11,9 +11,12 @@ setup(
     packages=find_packages(where="src"),
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/denzilrdz/images-compare",
+    project_urls={
+        "Homepage": "https://denzilrodrigues.dev/?ref=pypi",
+        "Source": "https://github.com/denzilrdz/images-compare",
+    },
     author="Denzil Rodrigues",
-    author_email="denzil.rdz@gmail.com",
+    author_email="hi@denzilrodrigues.dev",
     license="MIT",
     classifiers=[
         "License :: OSI Approved :: MIT License",
