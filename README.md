@@ -31,7 +31,7 @@ The function `verify_images` is designed to take three parameters: the first two
 
 ## Authors
 
-[Denzil Rodrigues](https://denzilrdz.github.io/denzilrodrigues/)
+[Denzil Rodrigues](https://denzilrodrigues.dev/?ref=gh-images-compare)
 
 
 ## License
